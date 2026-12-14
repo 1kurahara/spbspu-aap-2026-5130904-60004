@@ -1,4 +1,4 @@
-#include "diamond.hpp"
+#include <diamond.hpp>
 #include <stdexcept>
 
 ryabchikov::Diamond::Diamond(point_t center, double horizontal, double vertical):
@@ -6,8 +6,7 @@ ryabchikov::Diamond::Diamond(point_t center, double horizontal, double vertical)
   horizontal_(horizontal),
   vertical_(vertical)
 {
-  if (horizontal_ <= 0 || vertical_ <= 0)
-  {
+  if (horizontal_ <= 0 || vertical_ <= 0) {
     throw std::invalid_argument("diamond: diagonals must be positive");
   }
 }
@@ -35,10 +34,14 @@ void ryabchikov::Diamond::move(double dx, double dy)
 
 void ryabchikov::Diamond::scale(double k)
 {
-  if (k <= 0)
-  {
+  if (k <= 0) {
     throw std::invalid_argument("scale coefficient must be positive");
   }
   horizontal_ *= k;
   vertical_ *= k;
+}
+
+ryabchikov::Shape *ryabchikov::Diamond::clone() const
+{
+  return new Diamond(*this);
 }

@@ -1,4 +1,4 @@
-#include "rectangle.hpp"
+#include <rectangle.hpp>
 #include <stdexcept>
 
 ryabchikov::Rectangle::Rectangle(point_t lower_left, point_t upper_right):
@@ -6,8 +6,7 @@ ryabchikov::Rectangle::Rectangle(point_t lower_left, point_t upper_right):
   width_(upper_right.x - lower_left.x),
   height_(upper_right.y - lower_left.y)
 {
-  if (width_ <= 0 || height_ <= 0)
-  {
+  if (width_ <= 0 || height_ <= 0) {
     throw std::invalid_argument("rectangle: wrong corners");
   }
 }
@@ -35,10 +34,14 @@ void ryabchikov::Rectangle::move(double dx, double dy)
 
 void ryabchikov::Rectangle::scale(double k)
 {
-  if (k <= 0)
-  {
+  if (k <= 0) {
     throw std::invalid_argument("scale coefficient must be positive");
   }
   width_ *= k;
   height_ *= k;
+}
+
+ryabchikov::Shape *ryabchikov::Rectangle::clone() const
+{
+  return new Rectangle(*this);
 }

@@ -1,10 +1,9 @@
 #ifndef SHAPE_HPP
 #define SHAPE_HPP
 
-#include "base-types.hpp"
+#include <base-types.hpp>
 
-namespace ryabchikov
-{
+namespace ryabchikov {
   class Shape
   {
   public:
@@ -14,6 +13,7 @@ namespace ryabchikov
     virtual void move(point_t point) = 0;
     virtual void move(double dx, double dy) = 0;
     virtual void scale(double k) = 0;
+    virtual Shape *clone() const = 0;
   };
 }
 

@@ -1,4 +1,4 @@
-#include "xquare.hpp"
+#include <xquare.hpp>
 #include <cmath>
 #include <stdexcept>
 
@@ -6,8 +6,7 @@ ryabchikov::Xquare::Xquare(point_t center, double side):
   center_(center),
   side_(side)
 {
-  if (side_ <= 0)
-  {
+  if (side_ <= 0) {
     throw std::invalid_argument("xquare: side must be positive");
   }
 }
@@ -36,9 +35,13 @@ void ryabchikov::Xquare::move(double dx, double dy)
 
 void ryabchikov::Xquare::scale(double k)
 {
-  if (k <= 0)
-  {
+  if (k <= 0) {
     throw std::invalid_argument("scale coefficient must be positive");
   }
   side_ *= k;
+}
+
+ryabchikov::Shape *ryabchikov::Xquare::clone() const
+{
+  return new Xquare(*this);
 }
