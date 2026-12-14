@@ -3,7 +3,8 @@
 
 #include <shape.hpp>
 
-namespace ryabchikov {
+namespace ryabchikov
+{
   class Xquare: public Shape
   {
   public:

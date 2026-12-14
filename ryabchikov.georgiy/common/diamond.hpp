@@ -3,7 +3,8 @@
 
 #include <shape.hpp>
 
-namespace ryabchikov {
+namespace ryabchikov
+{
   class Diamond: public Shape
   {
   public:

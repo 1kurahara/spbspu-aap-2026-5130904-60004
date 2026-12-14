@@ -4,7 +4,8 @@
 #include <cstddef>
 #include <shape.hpp>
 
-namespace ryabchikov {
+namespace ryabchikov
+{
   class CompositeShape
   {
   public:

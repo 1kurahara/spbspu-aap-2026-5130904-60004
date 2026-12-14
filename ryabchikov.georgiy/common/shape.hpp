@@ -3,7 +3,8 @@
 
 #include <base-types.hpp>
 
-namespace ryabchikov {
+namespace ryabchikov
+{
   class Shape
   {
   public:

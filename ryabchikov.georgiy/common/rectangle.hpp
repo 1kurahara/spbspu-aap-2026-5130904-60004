@@ -3,7 +3,8 @@
 
 #include <shape.hpp>
 
-namespace ryabchikov {
+namespace ryabchikov
+{
   class Rectangle: public Shape
   {
   public:
