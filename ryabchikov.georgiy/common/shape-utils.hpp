@@ -1,7 +1,7 @@
 #ifndef SHAPE_UTILS_HPP
 #define SHAPE_UTILS_HPP
 
-#include <shape.hpp>
+#include "shape.hpp"
 
 namespace ryabchikov
 {

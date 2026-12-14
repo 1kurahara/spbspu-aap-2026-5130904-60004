@@ -1,4 +1,4 @@
-#include <diamond.hpp>
+#include "diamond.hpp"
 #include <stdexcept>
 
 ryabchikov::Diamond::Diamond(point_t center, double horizontal, double vertical):

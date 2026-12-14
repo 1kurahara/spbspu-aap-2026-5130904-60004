@@ -2,10 +2,10 @@
 #include <iomanip>
 #include <iostream>
 #include <stdexcept>
-#include <diamond.hpp>
-#include <rectangle.hpp>
-#include <shape-utils.hpp>
-#include <xquare.hpp>
+#include "../common/diamond.hpp"
+#include "../common/rectangle.hpp"
+#include "../common/shape-utils.hpp"
+#include "../common/xquare.hpp"
 #include "composite-shape.hpp"
 
 namespace ryabchikov

@@ -4,8 +4,7 @@
 ryabchikov::CompositeShape::CompositeShape():
   shapes_(nullptr),
   size_(0)
-{
-}
+{}
 
 ryabchikov::CompositeShape::CompositeShape(const CompositeShape &other):
   shapes_(nullptr),
